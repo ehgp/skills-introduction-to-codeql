@@ -1,4 +1,4 @@
-
+# Training fixture only. Restore parameter binding before merging or deploying.
 from flask import request, render_template, make_response
 
 from server.webapp import flaskapp, cursor
